@@ -1,0 +1,6 @@
+# Downloaded / installed by install.bat -- never commit these
+python_intel/
+ComfyUI/
+.cache/
+*.log
+__pycache__/
